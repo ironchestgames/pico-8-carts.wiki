@@ -99,26 +99,27 @@ There are active skills and passive skills. Active skills you have to assign to 
 - _Cannot be frozen,_ if you get hit with an ice attack you take 1 damage and (e.g. demon casters) you will freeze until you've thawed, but with this skill you will not freeze, you'll still receive 1 damage though
 
 ## Places and Enemies
-There are 4 different places with distinct enemies and unique bosses.
+There are 4 different places with distinct enemies and unique 
 
 ### Troll Cave
-Level: 1
-Enemies: Ugly trolls
-Boss: A Giant troll
+Level: 1  
+Enemies: Ugly trolls  
+Boss: A Giant Troll  
 
 ### Abandoned Cellar
-Level: ~5
-Enemies: Bats
-Boss: Samael the fallen
+Level: ~5  
+Enemies: Bats  
+Boss: Samael the Fallen  
 
 ### Catacombs
-Level: ~9
-Enemies: Skeletons
-Boss: The Forgotten King
+Level: ~9  
+Enemies: Skeletons  
+Boss: The Forgotten King  
 
 ### Hell
-Level: ~13
-Enemies:
+Level: ~13  
+Enemies: Demon Lords and Firebats  
+Boss: The Evil  
 
 ## Known issues
 
