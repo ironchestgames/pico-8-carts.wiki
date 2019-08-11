@@ -1,6 +1,10 @@
-# Manual for Virtuous Vanquisher of Evil (v1.0)
+# Manual for Virtuous Vanquisher of Evil (v1.1)
 
 ## FAQ
+
+### Is there multiplayer?
+
+No, singleplayer only.
 
 ### Where are my Quality of Life features?!
 
