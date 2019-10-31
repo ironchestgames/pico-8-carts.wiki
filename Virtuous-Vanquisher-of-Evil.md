@@ -103,7 +103,7 @@ There are active skills and passive skills. Active skills you have to assign to 
 - _Cannot be frozen,_ if you get hit with an ice attack you take 1 damage and (e.g. demon casters) you will freeze until you've thawed, but with this skill you will not freeze, you'll still receive 1 damage though
 
 ## Places and Enemies
-There are 4 different places with distinct enemies and unique 
+There are 4 different areas with distinct enemies and unique parameters for the randomised dungeon layout.
 
 ### Troll Cave
 Level: 1  
