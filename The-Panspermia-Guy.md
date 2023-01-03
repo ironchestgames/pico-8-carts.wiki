@@ -204,5 +204,5 @@ Beasts, will always try to eat you if you're getting too close:
 - 
 
 ## Links
-[Pico-8 forum (release post)](https://www.lexaloffle.com/bbs/?pid=123425)
-<https://ironchestgames.itch.io/the-panspermia-guy>
+- <https://www.lexaloffle.com/bbs/?pid=123425> Pico-8 forum release post
+- <https://ironchestgames.itch.io/the-panspermia-guy>
