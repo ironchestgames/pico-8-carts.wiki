@@ -192,3 +192,17 @@ Beasts, will always try to eat you if you're getting too close:
 
 - They love big industries and to hunt and kill
 - If you find one of their scouts you can help them hunt a beast by luring it close to the scout which will then shoot the beast and thank you, a bit sarcastically
+
+## Tips
+
+- Only shoot seeds when you can hyperjump
+- The Deterrer helps tremendously in the end-game when all planets have many beasts
+- If you are being attacked and you have something you really want to have in a storage, pick it up. It can't be destroyed while you have it picked up
+- The trap is really hard to do while in a stressed situation, you will likely run into it and die 
+- In the beginning it's usually good to just send seeds without diversity bonus just to get a few points in. It helps with probabilities of more samples available in next solar systems.
+- In the beginning it's usually good to not put samples into the Seed Cannon unless you are sure you have enough fuel. It can get so bad you need to convert a green sample
+- 
+
+## Links
+[Pico-8 forum (release post)](https://www.lexaloffle.com/bbs/?pid=123425)
+<https://ironchestgames.itch.io/the-panspermia-guy>
