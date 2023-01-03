@@ -35,6 +35,7 @@ Not persisted:
 - You always start in the cryo chamber at every session
 - The only purpose of the cryo (except flavour) is to leave it up to you when you are stuck and can't move forward anymore
 - The self-destruct action will end your current adventure, and you will start over from nothing (highscore will be saved though)
+- Can not break
 
 ### Navigation "NAVCOM"
 
@@ -50,15 +51,20 @@ Not persisted:
 	- Left
 		+ Will blink green if the current planet has either surface anomaly or distress signal
 		+ Will blink red if there is a hostile ship nearby
+* If it breaks:
+	- The panel will stop working
+	- Instead of showing surface anomaly or distress signals it will just show "system unstable"
+	- It will randomly reboot (the reboot can be sped up by pressing O/C)
 
 ### Score Tracker
 
-- The last highscore
-- Score for the current adventure
-- Seeds shot in the current adventure
-- Breakdown of the score of the last seed
+- Shows last highscore
+- Shows score for the current adventure
+- Shows seeds shot in the current adventure
+- Shows breakdown of the score of the last seed
 	+ The first four values shows the score of the sample type
 	+ The fifth value is the diversity bonus, which you will get for seeds with 4 different color samples
+- If it breaks: it will no longer show the score breakdown of the last seed
 
 ### Seed Cannon
 
@@ -73,28 +79,30 @@ Not persisted:
 	+ 12 points per green blood
 	+ 12 points per white blood
 	+ 12 points in diversity bonus (blue) if the four samples are all different colors
+- If it breaks: it will randomly misfire in which case you will have to fire it again (no seed is ever lost)
 
 ### Engine
 
 - It's what moves you forward to next planet/solar system
 - It runs on water
 - It costs 1 fuel to travel, both to next planet and to do hyperjump
-- If the engine is broken it costs 2 fuel
 - You can refuel with water samples, 1 water sample is 1 fuel
 - The tank holds 5 fuel
 - The fuel level can be seen on the fuel gauge
+- A red warning indicator will light up above the fuel gauge when you only have 1 fuel left
+- If it breaks: traveling will cost 2 fuel instead of 1
 
 ### Tool storages
 
 - You will find tools on planets sometimes, those can be stored here
 - There are two slots for storage
 - If you are carrying a tool it will swap with the one in the storage
-- If a hostile ship hits a tool storage, the tool will disappear
+- If it breaks: the storage itself can not break, but if hit and there is a tool inside the tool will disappear
 
 ### Elevator
 
 - Will take you between the ships two floors
-- If an elevator door is broken it will randomly not work, you just have to try again, and maybe again and again...
+- If it breaks: it will randomly not work, you just have to try again, and maybe again and again...
 
 ### Shuttle
 
@@ -108,10 +116,58 @@ Not persisted:
 - One sample per crate
 - You can select which sample to store by holding down O/C and pressing the left/right arrow buttons
 - You can not swap samples with the sample case
-- If a sample storage crate breaks the sample inside it will be lost
+- If it breaks: sample inside it will be lost, and the storage will not be usable
 
 ### Water Converter
 
 - Converts any sample to water
 - You can select which sample to convert by holding down O/C and pressing the left/right arrow buttons
-- If the Water Converter breaks it is not usable at all
+- If it breaks: you can not use it
+
+## Planets
+
+### Movement on Planets
+
+- Use your arrow keys to move around
+- If you hold down X while moving you will sprint, but can only do so for a little while
+- You can move through anything while walking, but you will collide with things while running
+- You can not walk on lava
+
+### Uninhabited Planets
+
+- You can go down to planets in your Shuttle
+- Planets have the probability to have bio material on them which you can take samples to make the seeds
+- Flora and fauna will be random, but based off of your score. The sliding range is 0-640 points, the higher your score - the higher the chances are that planets will contain flora with samples. But also: the higher your score - the more beasts.
+- Planet type is procedurally generated, so you will probably never see the same type of planet (flora, fauna, colors, layout) ever again.
+- There are three different kinds of event that sometimes can happen on uninhabited planets:
+	+ Surface Anomaly - An old ruin with some artefact (tool)
+	+ Distress Signal - Always a ship wreck from either Martians or Tauriens. It will always be blood to be sampled next to it, and there is a probability that you will find a tool next to it as well
+	+ Alien Scout - Distinguished by a ship in orbit. It's either a Martian or a Taurien. If you do not do as they say they will shoot your ship and hunt you within the solar system. They have a task for you to do:
+		* Martians: Trade water for green sample. You just walk up to them and press "Trade" with a water sample in your sample case.
+		* Tauriens: Help them hunt. Do this by leading a beast close to them, they will proceed to shoot the beast. You can take the blood sample that's left behind.
+
+Beasts:
+- Ducksnakes: slow, low vision
+- Batbirds: slow, low vision
+- Catbears: half-slow, half-low vision
+- Nosebulls: slow, very low vision
+- Big Spider: half-slow, low vision
+- Slimeblob: very slow, very good vision
+- Ghost Gnawers: fast, good vision
+- Fire Gnawers: fast, good vision
+- Rabbits: half-slow and good vision, is the only beast that will not hunt you but rather flee
+- Spider-Droids: ultra fast, ultra good vision, is only found on Spider-Droid planets or if they come down to a planet to hunt you.
+
+### Alien planets
+
+- Martians: There will always be a Martian scout to trade water with. There will be skulls and ribs to sample. The surface is beige.
+- Tauriens: There will always be a Taurien scout to help hunt, and there will always be at least one beast. Sometimes that beast is a rabbit, which is the only beast that is running away from you. In that case you need to chase it towards the Taurien scout instead. There will be skulls and ribs to sample. The surface is brownish.
+- Spider-Droids: There will be max 12 Spider-Droids. There will always be a Talisman pillar. There will always be a hostile Spider-Droid ship show up and shot at you. The surface is lilac.
+
+## Tools
+
+- The Drill: Set it off and it will drill down and in a few seconds pop up with a small water hole formed. Excellent choice in the start of things.
+- The Trap: Set it and lure beasts into it (or anything really) to have it swiftly wrap its sharp jaws around its prey and kill it, leaving a pool of blood to be sampled. Watch out, if you run on it you will trap yourself and die.
+- The Deterrer: Set it and watch all those scary beasts flee away from the annoying sound. Tip: While they are fleeing they will not attack you, no matter how close you are. Bonus: it works on Spider-Droids as well.
+- Spare part: Repair your ship's broken equipment.
+- Spider-Droid Talisman: Take it down to a Spider-Droid planet and put it on the special pillar, the Spider-Droid will become friendly and thank you, and they will never hunt you again (unless you kill one of them.)
