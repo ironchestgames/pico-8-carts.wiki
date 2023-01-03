@@ -4,11 +4,11 @@ This manual contains all there is to know about The Panspermia Guy, _including s
 
 ## Overview
 
-You're trying for highscore. You get points by shooting "seeds" which consists of 4 samples of bio material. Samples are gathered on planets by going down to a planet and picking stuff up.
+You're trying for highscore. You get points by shooting "seeds" which consists of 4 samples of bio material. Samples are gathered on planets by going down to a planet and picking up stuff.
 
 ## Persisted game states
 
-When you close the game some vital things are saved for your next session. Some things are not saved.
+When you close the game some vital things are saved for your next session.
 
 Persisted:
 - Last highscore
@@ -24,7 +24,7 @@ Persisted:
 
 Not persisted:
 - Current planet or current solar system, you will wake up in cryo at the start of the session
-- Any tool still on the planet
+- Any tool or sample still on the planet
 
 ## The ship
 
@@ -129,8 +129,10 @@ Not persisted:
 ### Movement on Planets
 
 - Use your arrow keys to move around
-- If you hold down X while moving you will sprint, but can only do so for a little while
-- You can move through anything while walking, but you will collide with things while running
+- Use O/C to do actions, like taking samples etc.
+- If there are no actions nearby O/C will instead show the sample case
+- If you hold down X while moving you will sprint, but can only do so for a little while until you start wheezing. You slob, you
+- You can move through anything while walking, but you will collide with things while running, which makes you go "ow" and if you are hunted you risk being eaten
 - You can not walk on lava
 
 ### Uninhabited Planets
@@ -146,7 +148,7 @@ Not persisted:
 		* Martians: Trade water for green sample. You just walk up to them and press "Trade" with a water sample in your sample case.
 		* Tauriens: Help them hunt. Do this by leading a beast close to them, they will proceed to shoot the beast. You can take the blood sample that's left behind.
 
-Beasts:
+Beasts, will always try to eat you if you're getting too close:
 - Ducksnakes: slow, low vision
 - Batbirds: slow, low vision
 - Catbears: half-slow, half-low vision
@@ -171,3 +173,22 @@ Beasts:
 - The Deterrer: Set it and watch all those scary beasts flee away from the annoying sound. Tip: While they are fleeing they will not attack you, no matter how close you are. Bonus: it works on Spider-Droids as well.
 - Spare part: Repair your ship's broken equipment.
 - Spider-Droid Talisman: Take it down to a Spider-Droid planet and put it on the special pillar, the Spider-Droid will become friendly and thank you, and they will never hunt you again (unless you kill one of them.)
+
+## Aliens
+
+### Spider-Droids
+
+- They hate life
+- Will come in a hostile ship a few seconds after you have shot a seed
+- They will follow you down to planets while they are hunting you. The will land a scout ship and run very fast to get you. You can trap them, which will give you the uncommon white sample and they will not land another scout on that planet while you are down there. As soon as you go up to your ship all that resets and they will hunt you down to planets again.
+- If you put the Spider-Droid Talisman on the Talisman Pillar on a Spider-Droid Planet they will stop hating life. They will stop hunting you
+
+### Martians
+
+- They have an imperialistic way of destroying the water sources wherever they go
+- If you find one of their scouts you can trade them a water sample to get a green sample
+
+### Tauriens
+
+- They love big industries and to hunt and kill
+- If you find one of their scouts you can help them hunt a beast by luring it close to the scout which will then shoot the beast and thank you, a bit sarcastically
