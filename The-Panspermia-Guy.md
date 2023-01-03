@@ -164,15 +164,21 @@ Beasts, will always try to eat you if you're getting too close:
 ### Alien planets
 
 **Martians**
+
 ![](https://github.com/ironchestgames/pico-8-carts/blob/master/thepanspermiaguy/wiki/martianworld.png)
+
 There will always be a Martian scout to trade water with. There will be skulls and ribs to sample. The surface is beige.
 
 **Tauriens**
+
 ![](https://github.com/ironchestgames/pico-8-carts/blob/master/thepanspermiaguy/wiki/taurienworld.png)
+
 There will always be a Taurien scout to help hunt, and there will always be at least one beast. Sometimes that beast is a rabbit, which is the only beast that is running away from you. In that case you need to chase it towards the Taurien scout instead. There will be skulls and ribs to sample. The surface is brownish.
 
 **Spider-Droids**
+
 ![](https://github.com/ironchestgames/pico-8-carts/blob/master/thepanspermiaguy/wiki/droidworld.png)
+
 There will be max 12 Spider-Droids. There will always be a Talisman pillar. There will always be a hostile Spider-Droid ship show up and shot at you. The surface is lilac.
 
 ## Tools
