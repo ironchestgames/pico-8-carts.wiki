@@ -1,2 +1,4 @@
-# The Panspermia Guy complete manual
+# Complete manual
 (with spoilers)
+
+## The ship
