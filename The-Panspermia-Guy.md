@@ -10,15 +10,15 @@ You're trying for highscore. You get points by shooting "seeds" which consists o
 
 ### Navigation "NAVCOM"
 
-- You can only go forward, never backwards (if you forgot something on a planet then it's gone forever)
-- Traveling is either flying to next planet, or a hyperjump to next solar system.
-- If you made some alien angry and they are shooting at you, they will follow you within the system only. If you hyperjump they can't follow.
-- The screen will tell you if there's something special on the current planet, it's either _surface anomaly_ or _distress signal._
-- The panel have 2 lights:
- * Right
+* You can only go forward, never backwards (if you forgot something on a planet then it's gone forever)
+* Traveling is either flying to next planet, or a hyperjump to next solar system.
+* If you made some alien angry and they are shooting at you, they will follow you within the system only. If you hyperjump they can't follow.
+* The screen will tell you if there's something special on the current planet, it's either _surface anomaly_ or _distress signal._
+* The panel have 2 lights:
+ - Right
   + Will be steady green if your next navigation is a hyperjump
   + Will be steady red if you are out of fuel
- * Left
+ - Left
   + Will blink green if the current planet has either surface anomaly or distress signal
   + Will blink red if there is a hostile ship nearby
 
