@@ -8,6 +8,8 @@ You're trying for highscore. You get points by shooting "seeds" which consists o
 
 ## The ship
 
+![](https://github.com/ironchestgames/pico-8-carts/blob/master/thepanspermiaguy/wiki/ship.png)
+
 ### Navigation "NAVCOM"
 
 * You can only go forward, never backwards (if you forgot something on a planet then it's gone forever)
