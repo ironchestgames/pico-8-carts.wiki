@@ -168,11 +168,28 @@ Beasts, will always try to eat you if you're getting too close:
 
 ## Tools
 
-- The Drill: Set it off and it will drill down and in a few seconds pop up with a small water hole formed. Excellent choice in the start of things.
-- The Trap: Set it and lure beasts into it (or anything really) to have it swiftly wrap its sharp jaws around its prey and kill it, leaving a pool of blood to be sampled. Watch out, if you run on it you will trap yourself and die.
-- The Deterrer: Set it and watch all those scary beasts flee away from the annoying sound. Tip: While they are fleeing they will not attack you, no matter how close you are. Bonus: it works on Spider-Droids as well.
-- Spare part: Repair your ship's broken equipment.
-- Spider-Droid Talisman: Take it down to a Spider-Droid planet and put it on the special pillar, the Spider-Droid will become friendly and thank you, and they will never hunt you again (unless you kill one of them.)
+Tip: If you are carrying a tool on a planet you can not pick up or swap another tool.
+
+### The Drill
+- Set it off and it will drill down and in a few seconds pop up with a small water hole formed
+- Excellent choice in the start of things
+
+### The Trap
+- Set it and lure beasts into it (or anything really) to have it swiftly wrap its sharp jaws around its prey and kill it
+- Leaves a pool of blood to be sampled
+- Watch out, if you run on it you will trap yourself and die
+- Can not be picked up after it has been armed, so make sure there is something to trap on the planet first
+
+### The Deterrer
+- Set it and watch all those scary beasts flee away from the annoying sound
+- While they are fleeing they will not attack you, no matter how close you are
+
+### Spare part
+- Repair your ship's broken equipment.
+
+### Spider-Droid Talisman
+- Take it down to a Spider-Droid planet and put it on the special pillar
+- The Spider-Droids will become friendly and thank you, and they will never hunt you again (unless you kill one of them.)
 
 ## Aliens
 
