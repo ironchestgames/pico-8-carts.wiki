@@ -1,4 +1,4 @@
-# Manual for Virtuous Vanquisher of Evil (v1.1)
+# Manual for v1.1
 
 ## FAQ
 
