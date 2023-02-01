@@ -139,7 +139,8 @@ Not persisted:
 
 - You can go down to planets in your Shuttle
 - Planets have the probability to have bio material on them which you can take samples to make the seeds
-- Flora and fauna will be random, but based off of your score. The sliding range is 0-640 points, the higher your score - the higher the chances are that planets will contain flora with samples. But also: the higher your score - the more beasts.
+- Flora and fauna will be random, but based off of your score. The sliding range is 0-400 points, the higher your score - the higher the chances are that planets will contain flora with samples. But also: the higher your score - the more beasts.
+- Green planets have a higher probability of being lush
 - Planet type is procedurally generated, so you will probably never see the same type of planet (flora, fauna, colors, layout) ever again.
 - There are three different kinds of event that sometimes can happen on uninhabited planets:
 	+ Surface Anomaly - An old ruin with some artefact (tool)
