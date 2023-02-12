@@ -184,7 +184,7 @@ There will be max 12 Spider-Droids. There will always be a Talisman pillar. Ther
 
 ## Tools
 
-Tip: If you are carrying a tool on a planet you can not pick up or swap another tool.
+Tip: If you are carrying a tool on a planet you can not pick up or swap another tool, you have to first put down the tool to be able to pick up something else.
 
 ### The Drill
 - Set it off and it will drill down and in a few seconds pop up with a small water hole formed
