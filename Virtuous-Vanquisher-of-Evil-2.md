@@ -130,13 +130,17 @@ After getting your first star there's a chance any item that drops will be an ep
 
 ## Skills
 
-(TBD)
+There is no hidden effect from items, thus all skills you have are visible in the pause menu. The ones that has the button icons below them are the ones that are active for that attack (sword / bow / staff).
+
+Active skills have a dark red background. If they don't have a skill button below them they do not have any effect on the vanquisher's attacks.
+
+Passive skills have a dark blue background. They always have an effect on the vanquisher. Some are specific to certain attacks (arrow wall bouncing is only for the bow attack and will thus show the ❎ below it).
 
 ### Active skills
 
-(TBD)
+Active skills are attacks that are performed when pressing buttons.
 
-#### Mundane
+#### Mundane attack
 
 Affliction: Bruise
 
