@@ -1,0 +1,287 @@
+This is a wiki for the game Virtuous Vanquisher of Evil 2, made by Ironchest Games.
+
+# Welcome
+
+You are needed to become a Virtuous Vanquisher of Evil (again)! The evil spreads across the land, and blabla
+
+# Notes on this wiki
+
+When you see any of these icons, they mean buttons:
+
+- ⬅️ - left
+- ➡️ - right
+- ⬆️ - up
+- ⬇️ - down
+- ❎ - x (pico-8 'X')
+- 🅾️ - z/c (pico-8 'O')
+- ↩️ - enter (pico-8 'pause')
+
+# PICO-8, why the game is so small
+
+# How to play
+
+# Game mechanics and systems
+
+If you want to get better at the game and vanquish evil virtuously over many iterations, you'll get the systems important parts described below.
+
+The game is fully beatable without this knowledge. If you think it is fun to figure stuff out on your own I suggest you skip reading further and just play. If you want to delve a little deeper to rank up those stars, head on and we'll get into some core game systems!
+
+## World structure
+
+This is how the worlds are connected, and where you travel to when traveling forwards.
+
+House -> Ice Orc Forest -> Troll Woods -> Jungle Cellars -> Skelly Catacombs -> Demon Dungeons -> (back to House with +1 star)
+
+Each world has three levels:
+
+1. Normal amount of enemies (1 item drop)
+2. Larger amount of enemies (2 item drops)
+3. World boss with even larger amount of enemies (1 item drop + 1 world boss item drop)
+
+## Warping (traveling)
+
+There is one warpstone on every level. It activates when there are no enemies on the level. You can travel either forward ➡️ or back ⬅️ (except at the house, there you can only travel forward).
+
+### Traveling forward
+
+When traveling forward you always get to the next, often harder, level (as shown in the diagram on World Structure).
+
+This also saves the new place where the warpstone at the house will warp you to. Traveling forward cannot be undone.
+
+When you choose to travel forward from the warpstone next to your house, you will arrive at the first level of the last world you were in.
+
+### Traveling backwards
+
+When traveling backwards you always go back to your house. The world you where on is always saved automatically.
+
+## Damage and Dying
+
+The vanquisher has a certain value of health. There is no way to increase the maximum health in the game.
+
+When being hit and affected by afflictions, the visible area around the vanquisher will change in size. This visible area is directly correlated with the vanquishers current health. If the size ever shrinks to nothing, you are dead and a skull will appear to indicate this. Until you see the skull you are still alive.
+
+When you die (yes, you will die) you start over at your house. The world you were on is saved automatically. When you travel forward again you will start at the first level of the last world you were in.
+
+Yes, dying is just a morbid way to traveling back to your house.
+
+## Stars
+
+After you have vanquished the last evil and you use the warpstone to travel, it will let you travel backwards - back to your house, but also forward - to get a star. Traveling forward also lands you back at your house, but with increased difficulty. This will be instantly visible by the new enemy type in the first level.
+
+Even though there are only so many places to show the stars in the pause menu, you can have many stars. Each star increases the number of enemies per level, and also the chance of epic item drops.
+
+## The pause menu
+
+Pressing pause/enter ↩️ will open the pause menu.
+
+### Button icons
+
+There are three different button icons:
+
+- 🅾️ - Sword attack
+- ❎ - Bow attack
+- 🅾️+❎ - Staff attack
+
+These are always showing under the corresponding weapon. They can also show up below other items, if that item share the skill for that weapon. This will then give that weapon an increased skill level for that attack.
+
+## Items
+
+Items are the meat of the character development in the game. Items also enables which skills the vanquisher can use.
+
+### Item types
+
+There are sixteen item types in the game. The vanquisher can only equip one item per item type at any single time.
+
+E.g. picking up a newly found sword will drop the old sword.
+
+Three of the item types are special. They dictate which skills are used for attacks:
+
+- Sword - the 🅾️ button. Tap to attack.
+- Bow - the ❎ button. Press and hold to draw the bow harder. When the button is released an arrow will fly in the direction the vanquisher is facing. The longer the hold/draw was, the longer the arrow will fly.
+- Staff - both 🅾️+❎ together. Press and hold for a continuous attack, and some have an effect on releasing. Some skills have a marker that can be moved with ⬅️➡️⬆️⬇️. Costs a small amount of health to keep attacking.
+
+#### Appearance
+
+Apart from the three weapons: Sword, Bow, and Staff, these items also change the appearance of the vanquisher, but have no special effect other than just looking cool:
+
+- Shield
+- Helmet
+- Cape
+- Armor
+- Boots
+
+If the vanquisher equips at least one item with the passive skill of stealth this will also affect the vanquisher's appearance. If the vanquisher is not in any enemies range of sight, the appearance will be as "cloaked", signified by a dark blue color.
+
+### World boss items
+
+There are five special boss items that can only be dropped by a specific boss.
+
+- Orb - Ice Orc Shaman
+- Skull - Troll Champion
+- Talisman - Damned Druid
+- Crown - Forgotten Queen
+- Demon's Eye - The Evil
+
+One way to get a specific boss item with a specific skill is to farm it. To do that you go to the world where the boss is, kill the boss, and then travel back to the house. The repeat to clear the three levels and kill the boss again until you find a boss item you want.
+
+### Epic items
+
+After getting your first star there's a chance any item that drops will be an epic item. These items have a different graphic to them, and most importantly adds two skill levels instead of just one.
+
+## Skills
+
+(TBD)
+
+### Active skills
+
+(TBD)
+
+#### Mundane
+
+Affliction: Bruise
+
+#### Ice wall
+
+Affliction: Freeze
+
+Effect: Will spawn ice walls that also has some minor block effect of missiles and attacks.
+
+Scaling: Increased ice wall count, and increased duration before ice wall meltes away.
+
+#### Fire fissure
+
+Affliction: Burn
+
+Effect: Will spawn fissures of fire that will burn for a set amount of time. Enemies touching the fire will start burning.
+
+Scaling: Fissures are bigger and open longer.
+
+#### Lightning
+
+Affliction: Stun
+
+Effect: Will spawn lightning strikes in a random places.
+
+Scaling: Increased lightning strike count.
+
+#### Vine spikes
+
+Affliction: Envenom (alt. Poison)
+
+Effect: Will spawn spikes that envenom enemies, and pull them closer.
+
+Scaling: Increased spike count, and spikes will be up for longer.
+
+#### Deflection bubbles
+
+Affliction: None
+
+Effect: Will spawn bubbles that deflect missiles back to the origin (missiles are basically attacks with a speed.)
+
+Scaling: Increased size of the bubbles.
+
+#### Teleportation
+
+Affliction: None
+
+Effect: Will teleport the vanquisher to a another position in the level.
+
+Scaling:
+
+- Sword - Chance of teleporting on swing
+- Bow -
+- Staff - Increased speed of the target position
+
+### Passive skills
+
+Passive skills are changing the way the game works in some rule-bending ways. You don't need to do anything special other than equipping.
+
+#### Haste
+
+Effect: Increased speed of movement.
+
+Scaling: More increased speed of movement.
+
+#### Health potion
+
+Effect: Spawns health potions on the level. Picking up a health potion removes any affliction.
+
+Scaling: Increased number of health potions spawned.
+
+#### Sword mastery
+
+Effect: Duplicates the sword attack in the direction of the attack.
+
+Scaling: Increased number of duplication.
+
+#### Stealth
+
+Effect: Enemies sight range is decreased. This is signified by the vanquisher appearance changing to a single dark color when not in any enemy's range of sight.
+
+Scaling: More decreased sight range of enemies.
+
+#### Arrow bounce
+
+Effect: Arrows bounce on level.
+
+Scaling: One extra bounce per skill level.
+
+#### Arrow wall phasing
+
+Effect: Arrows travel through walls.
+
+Scaling: Increased travel distance of arrows.
+
+## Afflictions
+
+There are six afflictions in the game. Afflictions are the only way to die in the game. You can only be affected by one affliction at the time. If you have one affliction and get hit with another one, the last affliction replace the older one.
+
+Afflictions are the same for the vanquisher as it is for enemies.
+
+### Bruised
+
+The most basic affliction. There's no downside apart from the shrunk visible area. It heals slowly with time.
+
+### Frozen
+
+You can't move. You need to attack 🅾️/❎ to heal from it.
+
+### Stunned
+
+You walk slower. You need to lean on to something to heal from it (move ⬅️➡️⬆️⬇️ into something on the map)
+
+### Envenomed
+
+You walk slower. The venom kills you slowly when you move, you need to stand still to heal from it.
+
+### Confused
+
+Your movement is reversed. You need to move ⬅️➡️⬆️⬇️ to heal from it.
+
+### Burning
+
+Slowly kills you if you are standing still. You need to move ⬅️➡️⬆️⬇️ to heal from it.
+
+## Enemies
+
+All enemies have at least one attack the can perform. Bosses have more than one attack that the cycle through.
+
+Enemies mainly make decisions based on the following three parameters:
+
+### Sight range
+
+The range at which the enemy is able to spot the vanquisher.
+
+If the vanquisher is within sight range, but not in attack range - the enemy will try to move toward the vanquisher.
+
+### Attack range
+
+The range at which the enemy decides to attack the vanquisher.
+
+If the vanquisher is within attack range, but not in fleeing range, then the enemy will start an attack toward the vanquisher.
+
+### Fleeing range
+
+The range at which the enemy decides to run away from the vanquisher.
+
+If the vanquisher is within the fleeing range, and the enemy is not attacking, then the enemy will try to run away from the vanquisher. If this is not possible it will default to attacking.
