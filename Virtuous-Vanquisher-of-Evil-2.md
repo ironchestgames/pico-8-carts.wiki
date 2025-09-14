@@ -280,13 +280,17 @@ While not an affliction, some enemies' attacks have a knockback effect. This wil
 
 All enemies have at least one attack they can perform. Bosses have more than one attack that they cycle through.
 
-Enemies mainly make decisions based on the following three parameters:
+Enemy health works the same as the vanquishers health. They will try to heal from afflictions in the same way (moving when on fire, standing still when envenomed, etc.) There is one important difference: a bleeding enemy never heals up to more than half its full life. The bleeding works as a checkpoint, to not have to kill the enemies one by one.
+
+If an enemy has an affliction it will try to avoid the player to heal. (You can chase envenomed enemies, they will move until they die.) If the vanquisher still comes to close, an afflicted enemy will try to attack.
+
+Non-afflicted enemies mainly make decisions based on the following three parameters:
 
 ### Sight range
 
 The range at which the enemy is able to spot the vanquisher.
 
-If the vanquisher is within sight range, but not in attack range - the enemy will try to move toward the vanquisher.
+If the vanquisher is within sight range, but not in attack range - the enemy will try to move toward the vanquisher. If the vanquisher moves out of sight the enemy still proceeds to move where the vanquisher was last seen.
 
 ### Attack range
 
