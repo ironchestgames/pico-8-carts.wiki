@@ -2,7 +2,7 @@ This is a wiki for the game Virtuous Vanquisher of Evil 2, made by Ironchest Gam
 
 # Welcome
 
-You are needed to become a Virtuous Vanquisher of Evil (again)! The evil spreads across the land, and blabla
+You are needed to become a Virtuous Vanquisher of Evil (again)! The evil spreads across the land, and you are the only one that can vanquish it.
 
 # Notes on this wiki
 
@@ -18,13 +18,17 @@ When you see any of these icons, they mean buttons:
 
 # PICO-8, why the game is so small
 
+(TBD)
+
 # How to play
+
+(TBD)
 
 # Game mechanics and systems
 
-If you want to get better at the game and vanquish evil virtuously over many iterations, you'll get the systems important parts described below.
+If you want to get better at the game and vanquish evil virtuously over many iterations, you'll need to understand the important parts described below.
 
-The game is fully beatable without this knowledge. If you think it is fun to figure stuff out on your own I suggest you skip reading further and just play. If you want to delve a little deeper to rank up those stars, head on and we'll get into some core game systems!
+The game is fully beatable without this knowledge. If you think it is fun to figure out stuff on your own I suggest you skip reading further and just play. If you want to delve a little deeper to rank up those stars, head on and we'll get into the inner workings!
 
 ## World structure
 
@@ -40,11 +44,11 @@ Each world has three levels:
 
 ## Warping (traveling)
 
-There is one warpstone on every level. It activates when there are no enemies on the level. You can travel either forward ➡️ or back ⬅️ (except at the house, there you can only travel forward).
+There is one warpstone on every level. It activates when there are no enemies on the level. You can travel either forward ➡️ or backwards ⬅️ (except at the house, there you can only travel forward).
 
 ### Traveling forward
 
-When traveling forward you always get to the next, often harder, level (as shown in the diagram on World Structure).
+When traveling forward you always get to the next, often harder, level (as shown in the diagram on [World Structure](#world-structure)).
 
 This also saves the new place where the warpstone at the house will warp you to. Traveling forward cannot be undone.
 
@@ -52,7 +56,9 @@ When you choose to travel forward from the warpstone next to your house, you wil
 
 ### Traveling backwards
 
-When traveling backwards you always go back to your house. The world you where on is always saved automatically.
+When traveling backwards you always go back to your house.
+
+The world you where on is always saved automatically. _Note that only the world is saved,_ not the particular level of the world. Traveling forward from the house will always only get you to the first level of that saved world.
 
 ## Damage and Dying
 
@@ -82,17 +88,17 @@ There are three different button icons:
 - ❎ - Bow attack
 - 🅾️+❎ - Staff attack
 
-These are always showing under the corresponding weapon. They can also show up below other items, if that item share the skill for that weapon. This will then give that weapon an increased skill level for that attack.
+These are always shown under the corresponding weapon. They can also show up below other items, if that item shares the skill for that weapon. This will then give that weapon an increased skill level for that attack.
 
 ## Items
 
-Items are the meat of the character development in the game. Items also enables which skills the vanquisher can use.
+Items are the core of character development in the game. Items also enable which skills the vanquisher can use.
 
 ### Item types
 
 There are sixteen item types in the game. The vanquisher can only equip one item per item type at any single time.
 
-E.g. picking up a newly found sword will drop the old sword.
+For example, picking up a newly found sword will drop the old sword.
 
 Three of the item types are special. They dictate which skills are used for attacks:
 
@@ -122,25 +128,25 @@ There are five special boss items that can only be dropped by a specific boss.
 - Crown - Forgotten Queen
 - Demon's Eye - The Evil
 
-One way to get a specific boss item with a specific skill is to farm it. To do that you go to the world where the boss is, kill the boss, and then travel back to the house. The repeat to clear the three levels and kill the boss again until you find a boss item you want.
+One way to get a specific boss item with a specific skill is to farm it. To do that, you go to the world where the boss is, kill the boss, and then travel back to the house. Then repeat to clear the three levels and kill the boss again until you find a boss item you want.
 
 ### Epic items
 
-After getting your first star there's a chance any item that drops will be an epic item. These items have a different graphic to them, and most importantly adds two skill levels instead of just one.
+After getting your first star, there's a chance any item that drops will be an epic item. These items have a different graphics, and most importantly add two skill levels instead of just one.
 
 ## Skills
 
-There is no hidden effect from items, thus all skills you have are visible in the pause menu. The ones that has the button icons below them are the ones that are active for that attack (sword / bow / staff).
+There is no hidden effect from items; all skills you have are visible in the pause menu. The ones that have the button icons below them are the ones that are active for that attack (sword / bow / staff).
 
-Active skills have a dark red background. If they don't have a skill button below them they do not have any effect on the vanquisher's attacks.
+Active skills have a dark red background. If they don't have a skill button below them, they do not have any effect on the vanquisher's attacks.
 
-Passive skills have a dark blue background. They always have an effect on the vanquisher. Some are specific to certain attacks (arrow wall bouncing is only for the bow attack and will thus show the ❎ below it).
+Passive skills have a dark blue background. They always have an effect on the vanquisher. Some are specific to certain attacks (arrow wall bouncing is only for the bow attack and will thus show the ❎ icon below it).
 
 ### Active skills
 
-Active skills are attacks that are performed when pressing buttons.
+Active skills are performed when pressing buttons, (as opposed to passive skills that are always on.)
 
-#### Mundane attack
+#### Basic attack
 
 Affliction: Bruise
 
@@ -150,7 +156,7 @@ Affliction: Freeze
 
 Effect: Will spawn ice walls that also has some minor block effect of missiles and attacks.
 
-Scaling: Increased ice wall count, and increased duration before ice wall meltes away.
+Scaling: Increased ice wall count, and increased duration before ice wall melts away.
 
 #### Fire fissure
 
@@ -180,7 +186,7 @@ Scaling: Increased spike count, and spikes will be up for longer.
 
 Affliction: None
 
-Effect: Will spawn bubbles that deflect missiles back to the origin (missiles are basically attacks with a speed.)
+Effect: Will spawn bubbles that deflect missiles back to the origin (missiles are basically attacks with a speed.) Enemies caught inside a bubble cannot move.
 
 Scaling: Increased size of the bubbles.
 
@@ -188,17 +194,17 @@ Scaling: Increased size of the bubbles.
 
 Affliction: None
 
-Effect: Will teleport the vanquisher to a another position in the level.
+Effect: Will teleport the vanquisher to another position in the level.
 
 Scaling:
 
 - Sword - Chance of teleporting on swing
-- Bow -
-- Staff - Increased speed of the target position
+- Bow - Decreased drawing speed (need to hold ❎ shorter amount of time to go further.)
+- Staff - Increased speed of the target marker position
 
 ### Passive skills
 
-Passive skills are changing the way the game works in some rule-bending ways. You don't need to do anything special other than equipping.
+Passive skills change the way the game works in some rule-bending ways. You don't need to do anything special other than equipping, they are always on.
 
 #### Haste
 
@@ -238,7 +244,7 @@ Scaling: Increased travel distance of arrows.
 
 ## Afflictions
 
-There are six afflictions in the game. Afflictions are the only way to die in the game. You can only be affected by one affliction at the time. If you have one affliction and get hit with another one, the last affliction replace the older one.
+There are six afflictions in the game. Afflictions are the only way to die in the game. You can only be affected by one affliction at a time. If you have one affliction and get hit with another one, the last affliction replaces the older one.
 
 Afflictions are the same for the vanquisher as it is for enemies.
 
@@ -256,7 +262,7 @@ You walk slower. You need to lean on to something to heal from it (move ⬅️�
 
 ### Envenomed
 
-You walk slower. The venom kills you slowly when you move, you need to stand still to heal from it.
+You walk slower. The venom kills you slowly when you move; you need to stand still to heal from it.
 
 ### Confused
 
@@ -266,9 +272,13 @@ Your movement is reversed. You need to move ⬅️➡️⬆️⬇️ to heal fro
 
 Slowly kills you if you are standing still. You need to move ⬅️➡️⬆️⬇️ to heal from it.
 
+### Knockback
+
+While not an affliction, some enemies' attacks have a knockback effect. This will set the vanquisher back some distance. There is no way in the game to prevent this other than avoiding getting hit.
+
 ## Enemies
 
-All enemies have at least one attack the can perform. Bosses have more than one attack that the cycle through.
+All enemies have at least one attack they can perform. Bosses have more than one attack that they cycle through.
 
 Enemies mainly make decisions based on the following three parameters:
 
@@ -288,4 +298,4 @@ If the vanquisher is within attack range, but not in fleeing range, then the ene
 
 The range at which the enemy decides to run away from the vanquisher.
 
-If the vanquisher is within the fleeing range, and the enemy is not attacking, then the enemy will try to run away from the vanquisher. If this is not possible it will default to attacking.
+If the vanquisher is within the fleeing range, and the enemy is not attacking, then the enemy will try to run away from the vanquisher. If this is not possible, it will default to attacking.
